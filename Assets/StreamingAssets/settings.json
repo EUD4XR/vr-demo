@@ -1,0 +1,5 @@
+﻿{
+  "hassUrl": "YOUR_HOME_ASSISTANT_URL",
+  "hassToken": "YOUR_HOME_ASSISTANT_TOKEN",
+  "doLog": true
+}
